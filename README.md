@@ -4,6 +4,10 @@
 
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0--or--later-blue.svg)](LICENSE)
 
+## Upozornění / Právní doložka
+
+> Tento nástroj slouží výhradně pro osobní, studijní a výzkumné účely jako demonstrační integrace OpenWebUI. Nástroj neprovádí plošné stahování databáze, ale pouze jednorázové vyhledání veřejně dostupných informací. Texty právních předpisů jsou úředními díly vyloučenými z autorskoprávní ochrany (§ 3 písm. a) zákona č. 121/2000 Sb.). Autor nástroje nenese odpovědnost za případné porušení podmínek třetích stran koncovými uživateli.
+
 ## Co nástroj umí
 
 - **Vyhledávání předpisů** – podle klíčových slov, tématu nebo běžného dotazu (např. `výpovědní doba zaměstnance`, `zbraně a střelivo`, `ručení`).
